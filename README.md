@@ -21,8 +21,6 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-*(replace these with your own technologies)*
-
 ## 🤝 Let's connect
 
 If you like what I do, consider following me. ☺️
